@@ -10,14 +10,14 @@
 
 Last-mile delivery networks generate massive volumes of timestamped operational data every day, yet raw delivery logs rarely reveal where bottlenecks, extreme delays, or data-integrity anomalies are concentrated.
 
-This project demonstrates an end-to-end Business Intelligence workflow—using **PostgreSQL** for data preparation and analytical views, and **Power BI** for Star Schema modeling, advanced DAX, and interactive reporting—to analyze the **LaDe Shanghai last-mile delivery dataset** across **1,483,748 reporting-period deliveries** (May 1 – October 31, 2022).
+This project demonstrates an end-to-end Business Intelligence workflow, using **PostgreSQL** for data preparation and analytical views, and **Power BI** for Star Schema modeling, advanced DAX, and interactive reporting; to analyze the **LaDe Shanghai last-mile delivery dataset** across **1,483,748 reporting-period deliveries** (May 1 – October 31, 2022).
 
 The interactive report consists of four integrated pages:
 
-* **Logistics Operations Overview** – Executive KPIs, monthly volume/duration trends, day-of-week demand, and operational highlights
-* **Regional & Courier Performance** – Granular regional scorecards, workload concentration, and courier-level volume and delay rankings
-* **Delivery Quality & Exceptions** – Duration-band distributions, extreme-delay trends, zero-minute scan audits, and an isolated **November Carry-over Deliveries** investigation
-* **Actionable Recommendations & Insights** – Filter-aware executive narratives and a **Priority Action Watchlist** featuring custom SVG status badges
+* **Logistics Operations Overview:** Executive KPIs, monthly volume/duration trends, day-of-week demand, and operational highlights
+* **Regional & Courier Performance:** Granular regional scorecards, workload concentration, and courier-level volume and delay rankings
+* **Delivery Quality & Exceptions:** Duration-band distributions, extreme-delay trends, zero-minute scan audits, and an isolated **November Carry-over Deliveries** investigation
+* **Actionable Recommendations & Insights:** Filter-aware executive narratives and a **Priority Action Watchlist** featuring custom SVG status badges
 
 ---
 
