@@ -39,8 +39,8 @@ while automatically translating active filter selections into prioritized, actio
 ## 🌐 Explore the Interactive Dashboard
 
 You can interact with the live report directly via the **Power BI Service** by scanning the QR code below. Screenshots of the Power BI analysis and selected PostgreSQL query snippets are also included in this repository for quick review.
+<img width="190" height="217" alt="Power BI Service QR Code" src="https://github.com/user-attachments/assets/09e984d9-4da7-4347-980b-bfe2e98055ea" />
 
-<img width="200" alt="Power BI Service QR Code" src="Images/Dashboard_QR_Code.png" />
 
 > **Note:** Use the live Power BI Service link to interact with synced Region, Courier, and Date slicers, dynamic chart titles, and the Priority Action Watchlist directly in your browser; no desktop download required.
 ---
@@ -125,7 +125,8 @@ The dashboard was built around operational investigation rather than static repo
 
 The dashboard uses a **Star Schema** in Power BI designed around clean one-to-many (`1 -> *`) single-direction relationships.
 
-![Data Model](Images/05_Data_Model.png)
+<img width="1606" height="711" alt="Data Model" src="https://github.com/user-attachments/assets/c1c79e7d-69ad-49c5-9dde-0455a7d3ba54" />
+
 
 ### Fact & Analytical Tables
 * `public delivery_analysis_base`: Primary delivery-level fact table (1.48M+ rows)
