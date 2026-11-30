@@ -36,14 +36,13 @@ while automatically translating active filter selections into prioritized, actio
 
 ---
 
-## 📥 Download the Interactive Dashboard
+## 🌐 Explore the Interactive Dashboard
 
-The complete Power BI report file and supporting SQL scripts are included in this repository.
+You can interact with the live report directly via the **Power BI Service** by scanning the QR code below. Screenshots of the Power BI analysis and supporting PostgreSQL scripts are also included in this repository for quick review.
 
-📂 **Dashboard/LaDe_Last_Mile_Delivery_Dashboard.pbix**
+<img width="200" alt="Power BI Service QR Code" src="Images/Dashboard_QR_Code.png" />
 
-> **Note:** Open in **Power BI Desktop** to interact with synced Region, Courier, and Date slicers, dynamic chart titles, and the Priority Action Watchlist.
-
+> **Note:** Use the live Power BI Service link to interact with synced Region, Courier, and Date slicers, dynamic chart titles, and the Priority Action Watchlist directly in your browser—no desktop download required.
 ---
 
 ## 📂 Data Source
