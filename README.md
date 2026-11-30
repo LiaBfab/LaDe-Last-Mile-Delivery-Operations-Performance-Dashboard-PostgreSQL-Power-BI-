@@ -2,7 +2,7 @@
 
 **An end-to-end last-mile logistics analytics solution transforming 1.48 million Shanghai delivery records into interactive operational audits, exception tracking, and dynamic recommendations using PostgreSQL, Power Query, Power BI, and DAX.**
 
-![Logistics Operations Overview](Images/01_Logistics_Operations_Overview.png)
+<img width="1167" height="656" alt="Logistics Operations Overview" src="https://github.com/user-attachments/assets/84658477-6af2-4212-9380-710a79b46e71" />
 
 ---
 
@@ -38,7 +38,7 @@ while automatically translating active filter selections into prioritized, actio
 
 ## 🌐 Explore the Interactive Dashboard
 
-You can interact with the live report directly via the **Power BI Service** by scanning the QR code below. Screenshots of the Power BI analysis and supporting PostgreSQL scripts are also included in this repository for quick review.
+You can interact with the live report directly via the **Power BI Service** by scanning the QR code below. Screenshots of the Power BI analysis and selected PostgreSQL query snippets are also included in this repository for quick review.
 
 <img width="200" alt="Power BI Service QR Code" src="Images/Dashboard_QR_Code.png" />
 
@@ -114,7 +114,7 @@ The dashboard was built around operational investigation rather than static repo
 | Tool | Purpose |
 | --- | --- |
 | **PostgreSQL** | Raw data ingestion (`delivery_sh_raw`), cleaning (`delivery_sh_clean`), feature engineering, and analytical views |
-| **Power Query (M)** | Dimension table creation (`Dim_Region`, `Dim_Courier`) and data type standardization |
+| **Power Query (M)** | Dimension table creation (`Dim_Region`, `Dim_Courier`) and data standardization |
 | **Power BI Desktop** | Star Schema data modeling and interactive 4-page dashboard development |
 | **DAX** | Reporting-period KPIs, dynamic narrative titles, filter-aware recommendations, and SVG pill generation |
 | **SVG (Inline Data URLs)** | Custom cylindrical status badges with embedded sort keys inside native Power BI tables |
@@ -128,15 +128,15 @@ The dashboard uses a **Star Schema** in Power BI designed around clean one-to-ma
 ![Data Model](Images/05_Data_Model.png)
 
 ### Fact & Analytical Tables
-* `public delivery_analysis_base` – Primary delivery-level fact table (1.48M+ rows)
-* `public carryover_deliveries_november_2022` – Dedicated 116-row carry-over view linked via `order_id` (`1:1`)
-* `Priority Watchlist` – Aggregated entity-level watchlist (Regions & Couriers) ranked by SLA impact
+* `public delivery_analysis_base`: Primary delivery-level fact table (1.48M+ rows)
+* `public carryover_deliveries_november_2022`: Dedicated 116-row carry-over view linked via `order_id` (`1:1`)
+* `Priority Watchlist`: Aggregated entity-level watchlist (Regions & Couriers) ranked by SLA impact
 
 ### Dimension & Organization Tables
-* `DateTable` – Marked Date table (`May 1 – Nov 30, 2022`) linked to `delivery_date`
-* `Dim_Region` – Unique region lookup table (52 regions) built in Power Query
-* `Dim_Courier` – Unique courier lookup table (1,733 couriers) built in Power Query
-* `KPI Measures` – Dedicated measure container for organized DAX governance
+* `DateTable`: Marked Date table (`May 1 – Nov 30, 2022`) linked to `delivery_date`
+* `Dim_Region`: Unique region lookup table (52 regions) built in Power Query
+* `Dim_Courier`: Unique courier lookup table (1,733 couriers) built in Power Query
+* `KPI Measures`: Dedicated measure container for organized DAX governance
 
 ---
 
@@ -147,9 +147,9 @@ Before building visuals, the dataset was audited in PostgreSQL to validate compl
 ### Findings
 * **No nulls or duplicates** were found in required order IDs or timestamps, and **no negative delivery durations** existed.
 * **Year Standardization:** Source timestamp strings lacked a 4-digit year; the SQL cleaning pipeline explicitly standardized timestamps to `2022`.
-* **116 November Carry-over Records:** Orders accepted in late October (Oct 25–31) but delivered in November were retained for traceability and isolated from May–October reporting KPIs.
+* **116 November Carry-over Records:** Orders accepted in late October (Oct 25 - 31) but delivered in November were retained for traceability and isolated from May - October reporting KPIs.
 * **3,148 Zero-Minute Deliveries (0.21%):** Identical accept and delivery timestamps were preserved as telemetry/batch-scanning investigation candidates rather than deleted as assumed errors.
-* **Extreme Durations:** 5,341 May–October deliveries exceeded 1,000 minutes (5,457 in the full dataset, max 47,739 minutes). These were retained for exception analysis, prompting the use of **Median** and **P95** alongside **Average** duration.
+* **Extreme Durations:** 5,341 May - October deliveries exceeded 1,000 minutes (5,457 in the full dataset, max 47,739 minutes). These were retained for exception analysis, prompting the use of **Median** and **P95** alongside **Average** duration.
 
 ---
 
@@ -196,9 +196,9 @@ Built a DAX **Image URL** measure (`Status Pill SVG`) that renders crisp cylindr
 ---
 
 ### **3. Extreme Outlier Concentration (Region 6 & Courier 2130)**
-**Finding:** **Courier 2130** (operating exclusively in **Region 6**) completed **5,370** trips but recorded **3,053 later-day deliveries** (**56.85%** later-day rate), a **1,190-minute** median, and a **4,121-minute** P95—accounting for **63.9%** of all late trips network-wide and **97.9%** of late trips in Region 6.
+**Finding:** **Courier 2130** (operating exclusively in **Region 6**) completed **5,370** trips but recorded **3,053 later-day deliveries** (**56.85%** later-day rate), a **1,190-minute** median, and a **4,121-minute** P95; accounting for **63.9%** of all late trips network-wide and **97.9%** of late trips in Region 6.
 
-**Recommendation:** Prioritize immediate operational audit of **Courier 2130** and **Region 6**—reviewing scan-out compliance, route load, and batching delays—rather than applying broad network-wide policy changes.
+**Recommendation:** Prioritize immediate operational audit of **Courier 2130** and **Region 6**, reviewing scan-out compliance, route load, and batching delays—rather than applying broad network-wide policy changes.
 
 ---
 
@@ -231,23 +231,14 @@ lade-last-mile-delivery-analytics
 ├── README.md
 ├── LICENSE
 │
-├── SQL
-│   ├── 01_data_cleaning.sql
-│   ├── 02_analytical_views.sql
-│   └── 03_data_quality_checks.sql
-│
-├── Dashboard
-│   └── LaDe_Last_Mile_Delivery_Dashboard.pbix
-│
-├── Images
-│   ├── 01_Logistics_Operations_Overview.png
-│   ├── 02_Regional_and_Courier_Performance.png
-│   ├── 03_Delivery_Quality_and_Exceptions.png
-│   ├── 04_Actionable_Recommendations_and_Insights.png
-│   └── 05_Data_Model.png
-│
-└── Documentation
-    └── LaDe_Last_Mile_Delivery_Project_Journal.docx
+└── Images
+    ├── 01_Logistics_Operations_Overview.png
+    ├── 02_Regional_and_Courier_Performance.png
+    ├── 03_Delivery_Quality_and_Exceptions.png
+    ├── 04_Actionable_Recommendations_and_Insights.png
+    ├── 05_Data_Model.png
+    ├── 06_SQL_Query_Highlights.png
+    └── Dashboard_QR_Code.png
 ```
 
 ---
