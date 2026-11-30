@@ -42,7 +42,7 @@ You can interact with the live report directly via the **Power BI Service** by s
 
 <img width="200" alt="Power BI Service QR Code" src="Images/Dashboard_QR_Code.png" />
 
-> **Note:** Use the live Power BI Service link to interact with synced Region, Courier, and Date slicers, dynamic chart titles, and the Priority Action Watchlist directly in your browser—no desktop download required.
+> **Note:** Use the live Power BI Service link to interact with synced Region, Courier, and Date slicers, dynamic chart titles, and the Priority Action Watchlist directly in your browser; no desktop download required.
 ---
 
 ## 📂 Data Source
@@ -61,7 +61,7 @@ You can interact with the live report directly via the **Power BI Service** by s
 The dashboard was built around operational investigation rather than static reporting.
 
 ### Operations & Demand
-* How did delivery volume scale across the May–October 2022 reporting period?
+* How did delivery volume scale across the May - October 2022 reporting period?
 * Is delivery demand concentrated on specific days of the week or uniform across the week?
 
 ### Speed & Tail-End Reliability
@@ -105,7 +105,7 @@ The dashboard was built around operational investigation rather than static repo
 
 * **Dynamic Narrative Titles:** Every chart title and recommendation card updates automatically to reflect the active slicer context (network-wide, multi-region, single-region, or targeted single-courier audit).
 * **Custom SVG Status Badges:** Cylindrical, color-coded status pills (`ACTION REQUIRED`, `UNDER REVIEW`, `MONITORING`) rendered natively inside the Priority Action Watchlist table via DAX Image URLs.
-* **Isolated Carry-over Section:** Dedicated November carry-over KPIs separated from May–October completion metrics so carry-over orders are never misread as November demand.
+* **Isolated Carry-over Section:** Dedicated November carry-over KPIs separated from May - October completion metrics so carry-over orders are never misread as November demand.
 
 ---
 
