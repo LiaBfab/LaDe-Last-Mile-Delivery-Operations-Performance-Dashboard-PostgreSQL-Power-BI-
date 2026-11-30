@@ -38,7 +38,8 @@ while automatically translating active filter selections into prioritized, actio
 
 ## 🌐 Explore the Interactive Dashboard
 
-You can interact with the live report directly via the **Power BI Service** by scanning the QR code below. Screenshots of the Power BI analysis and selected PostgreSQL query snippets are also included in this repository for quick review.
+You can interact with the live report directly via the **Power BI Service** by scanning the QR code below. Screenshots of the Power BI analysis and selected PostgreSQL query snippets are also included in this repository for quick review.<br>
+
 <img width="190" height="217" alt="Power BI Service QR Code" src="https://github.com/user-attachments/assets/09e984d9-4da7-4347-980b-bfe2e98055ea" />
 
 
