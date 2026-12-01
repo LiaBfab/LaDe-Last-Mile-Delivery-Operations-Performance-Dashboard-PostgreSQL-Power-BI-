@@ -105,7 +105,7 @@ The dashboard was built around operational investigation rather than static repo
 
 ## Visualizations & Dynamic Intelligence
 
-* **Dynamic Narrative Titles:** Every chart title and recommendation card updates automatically to reflect the active slicer context (network-wide, multi-region, single-region, or targeted single-courier audit).
+* **Dynamic Narrative Titles:** Every chart title and recommendation card updates automatically to reflect the active slicer context.
 * **Custom SVG Status Badges:** Cylindrical, color-coded status pills (`ACTION REQUIRED`, `UNDER REVIEW`, `MONITORING`) rendered natively inside the Priority Action Watchlist table via DAX Image URLs.
 * **Isolated Carry-over Section:** Dedicated November carry-over KPIs separated from May - October completion metrics so carry-over orders are never misread as November demand.
 
