@@ -178,7 +178,7 @@ When counting active regions inside a Top 10 Courier bar chart, `DISTINCTCOUNT` 
 **Native Power BI tables do not support rounded pill badges or custom severity sorting on image measures.**
 
 ### Solution
-Built a DAX **Image URL** measure (`Status Pill SVG`) that renders crisp cylindrical SVG badges (`rx="14"`) and injects an invisible sort prefix (`id='1'`, `id='2'`, `id='3'`) at the start of the SVG string—locking `ACTION REQUIRED` to the top, followed by `UNDER REVIEW` and `MONITORING`.
+Built a DAX **Image URL** measure (`Status Pill SVG`) that renders crisp cylindrical SVG badges (`rx="14"`) and injects an invisible sort prefix (`id='1'`, `id='2'`, `id='3'`) at the start of the SVG string; locking `ACTION REQUIRED` to the top, followed by `UNDER REVIEW` and `MONITORING`.
 
 ---
 
