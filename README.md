@@ -2,7 +2,8 @@
 
 **An end-to-end last-mile logistics analytics solution transforming 1.48 million Shanghai delivery records into interactive operational audits, exception tracking, and dynamic recommendations using PostgreSQL, Power Query, Power BI, and DAX.**
 
-<img width="1167" height="656" alt="Logistics Operations Overview" src="https://github.com/user-attachments/assets/84658477-6af2-4212-9380-710a79b46e71" />
+<img width="1322" height="745" alt="Logistics Operations Overview" src="https://github.com/user-attachments/assets/df1c46d0-915d-4a76-967e-e9686d412f1a" />
+
 
 ---
 
